@@ -123,7 +123,7 @@ const filterEmptyStrings = (
 };
 
 const main = async () => {
-  const file = Bun.file("/var/home/luke/Downloads/test.xml");
+  const file = Bun.file("/var/home/zernoshka/Downloads/test.xml");
   const text = await file.text();
   const out = parseXml(text, {});
   match(out)
